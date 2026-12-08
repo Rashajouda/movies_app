@@ -5,6 +5,7 @@ import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.navigation.fragment.findNavController
 import com.example.movies_app.databinding.FragmentSigninBinding
 
 
@@ -18,4 +19,11 @@ class SigninFragment : Fragment() {
         return binding.root
     }
 
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+
+        binding.signupText.setOnClickListener {
+            findNavController().navigate(R.id.action_signin_to_signup)
+        }
+    }
 }
