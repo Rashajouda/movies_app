@@ -6,7 +6,7 @@ import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
 import com.example.movies_app.databinding.CategoryItemBinding
 
-class CategoryAdapter(private val categories : List<Category>) : RecyclerView.Adapter<CategoryAdapter.CategoryViewHolder>() {
+class CategoryAdapter(private val categories : List<Category>, private val onCategoryClick: (Category) -> Unit) : RecyclerView.Adapter<CategoryAdapter.CategoryViewHolder>() {
     class CategoryViewHolder(val biding: CategoryItemBinding) : RecyclerView.ViewHolder(biding.root){
 
     }
@@ -30,7 +30,9 @@ class CategoryAdapter(private val categories : List<Category>) : RecyclerView.Ad
         val color = ContextCompat.getColor(holder.itemView.context, category.backgroundColor)
         holder.biding.root.setCardBackgroundColor(color)
 
-
+        holder.itemView.setOnClickListener {
+            onCategoryClick(category)
+        }
     }
 
     override fun getItemCount(): Int {
