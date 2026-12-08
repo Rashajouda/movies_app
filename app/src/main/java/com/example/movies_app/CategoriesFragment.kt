@@ -19,6 +19,53 @@ class CategoriesFragment : Fragment() {
 
     }
 
-    private fun events(){}
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        initViews()
+    }
+
+    private fun initViews(){
+        val categories = listOf(
+            Category(
+                "Action",
+                R.color.action_category,
+                R.drawable.action_category,
+                "124"
+            ),
+            Category(
+                "Comedy",
+                R.color.comedy_category,
+                R.drawable.comedy_category,
+                "98"
+            ),
+            Category(
+                "Drama",
+                R.color.drama_category,
+                R.drawable.drama_category,
+                "143"
+            ),
+            Category(
+                "Horror",
+                R.color.horror_category,
+                R.drawable.horror_movie_category,
+                "61"
+            ),
+            Category(
+                "Animation",
+                R.color.animation_category,
+                R.drawable.animation_category,
+                "77"
+            ),
+            Category(
+                "Sci-Fi",
+                R.color.sci_fi_category,
+                R.drawable.sci_fi_category,
+                "55"
+            ),
+        )
+
+        val adapter = CategoryAdapter(categories)
+        binding.recyclerView.adapter = adapter
+    }
 
 }
