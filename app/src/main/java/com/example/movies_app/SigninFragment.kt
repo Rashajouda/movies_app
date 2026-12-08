@@ -23,7 +23,7 @@ class SigninFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         binding.signupText.setOnClickListener {
-            findNavController().navigate(R.id.action_signin_to_signup)
+            findNavController().navigate(R.id.action_singin_to_signup)
         }
     }
 }
