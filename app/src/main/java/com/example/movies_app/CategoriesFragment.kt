@@ -5,6 +5,7 @@ import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.navigation.fragment.findNavController
 import com.example.movies_app.databinding.FragmentCategoriesBinding
 
 class CategoriesFragment : Fragment() {
@@ -64,7 +65,9 @@ class CategoriesFragment : Fragment() {
             ),
         )
 
-        val adapter = CategoryAdapter(categories)
+        val adapter = CategoryAdapter(categories) { category ->
+            findNavController().navigate(R.id.action_categories_to_home)
+        }
         binding.recyclerView.adapter = adapter
     }
 
