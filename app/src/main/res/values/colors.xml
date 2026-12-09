@@ -23,4 +23,5 @@
     <color name="drama_category">#8A7BCB</color>
     <color name="animation_category">#3E9068</color>
     <color name="sci_fi_category">#4A7FA3</color>
+    <color name="rating_star">#FFF5C518</color>
 </resources>
