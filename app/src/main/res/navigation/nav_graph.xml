@@ -35,7 +35,9 @@
         android:name="com.example.movies_app.HomeFragment"
         android:label="HomeFragment"
         tools:layout="@layout/fragment_home">
-
+        <action
+            android:id="@+id/action_home_to_movie_detail"
+            app:destination="@id/movieDetailFragment" />
     </fragment>
 
     <fragment
@@ -54,7 +56,10 @@
         android:name="com.example.movies_app.MovieDetailFragment"
         android:label="MovieDetailFragment"
         tools:layout="@layout/fragment_movie_detail">
-
+        <argument
+            android:name="movieId"
+            app:argType="integer"
+            android:defaultValue="1" />
     </fragment>
 
 

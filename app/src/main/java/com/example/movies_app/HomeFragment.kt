@@ -8,9 +8,11 @@ import android.view.ViewGroup
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
 import android.widget.TextView
+import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
 import androidx.fragment.app.Fragment
+import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -127,8 +129,7 @@ class HomeFragment : Fragment() {
         }
 
     private fun onMovieClick(movie: Movie) {
-        // TODO: navigate to MovieDetailFragment once the action + argument
-        // are added to nav_graph (agree on it with the team first).
-        // findNavController().navigate(...)
+        val bundle = bundleOf("movieId" to movie.id)
+        findNavController().navigate(R.id.action_home_to_movie_detail, bundle)
     }
 }
