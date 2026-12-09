@@ -25,5 +25,9 @@ class SigninFragment : Fragment() {
         binding.signupText.setOnClickListener {
             findNavController().navigate(R.id.action_singin_to_signup)
         }
+
+        binding.signinButton.setOnClickListener {
+            findNavController().navigate(R.id.action_signin_to_home)
+        }
     }
 }
