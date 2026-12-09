@@ -33,7 +33,7 @@ class SignupFragment : Fragment() {
         }
 
         binding.signupButton.setOnClickListener {
-            // Handle sign up action
+            findNavController().navigate(R.id.action_signup_to_home)
         }
     }
 }
