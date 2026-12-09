@@ -25,7 +25,18 @@
     <string name="back_arrow">&lt;</string>
     <string name="favorites">Favorites</string>
     <string name="profile">Profile</string>
-
-
-
+    <string name="story">Story</string>
+    <string name="cast">Cast</string>
+    <string name="watch_now">Watch now</string>
+    <string name="detail_sample_title">Silent Harbor</string>
+    <string name="detail_sample_year">2024</string>
+    <string name="detail_sample_duration">2h 05m</string>
+    <string name="detail_sample_rating">★ 8.4</string>
+    <string name="detail_sample_genre_1">Drama</string>
+    <string name="detail_sample_genre_2">Mystery</string>
+    <string name="detail_sample_story">A retired lighthouse keeper finds an old letter that leads her back to the small harbor town she left thirty years ago.</string>
+    <string name="actor_1">Actor 1</string>
+    <string name="actor_2">Actor 2</string>
+    <string name="actor_3">Actor 3</string>
+    <string name="actor_4">Actor 4</string>
 </resources>
