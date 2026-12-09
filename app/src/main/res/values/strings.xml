@@ -23,4 +23,9 @@
     <string name="confirm_password">Confirm password</string>
     <string name="already_have_account">Already have an account?</string>
     <string name="back_arrow">&lt;</string>
+    <string name="favorites">Favorites</string>
+    <string name="profile">Profile</string>
+
+
+
 </resources>
