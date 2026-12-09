@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Separate file on purpose: avoids merge conflicts with the team's strings.xml / colors.xml -->
+<resources>
+    <color name="featured_bg">#FF3B2F7A</color>
+
+    <string name="home_greeting">Hello, Sara</string>
+    <string name="home_title">What to watch?</string>
+    <string name="home_avatar_initial">S</string>
+    <string name="home_search_hint">Search movies</string>
+    <string name="home_featured">Featured</string>
+    <string name="home_popular">Popular</string>
+    <string name="home_new_releases">New releases</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_rating">★ %1$s</string>
+    <string name="home_no_results">No movies found</string>
+    <string name="home_show_less">Show less</string>
+</resources>
