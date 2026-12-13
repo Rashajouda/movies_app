@@ -29,12 +29,14 @@ class MainActivity : AppCompatActivity() {
         val navHostFragment = supportFragmentManager
             .findFragmentById(R.id.nav_host_fragment) as NavHostFragment
         val navController = navHostFragment.navController
-        val prefs = getSharedPreferences("user_prefs", MODE_PRIVATE)
-    if (prefs.getBoolean("is_logged_in", false)) {
-        val graph = navController.navInflater.inflate(R.navigation.nav_graph)
-        graph.setStartDestination(R.id.homeFragment)
-        navController.graph = graph
-    }
+        val sharedPref = getSharedPreferences("user_prefs", MODE_PRIVATE)
+        val state = sharedPref.getBoolean("is_logged_in", false)
+        val navGraph = navController.navInflater.inflate(R.navigation.nav_graph)
+        if (state)
+        navGraph.setStartDestination(R.id.homeFragment)
+        else
+        navGraph.setStartDestination(R.id.signinFragment)
+        navController.graph = navGraph
         binding.bottomNavigation.setupWithNavController(navController)
         navController.addOnDestinationChangedListener { _, destination, _ ->
             when (destination.id) {
