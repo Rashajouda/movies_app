@@ -7,6 +7,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.navigation.fragment.findNavController
 import com.example.movies_app.databinding.FragmentSigninBinding
+import android.content.Context.MODE_PRIVATE
 
 
 class SigninFragment : Fragment() {
@@ -27,6 +28,8 @@ class SigninFragment : Fragment() {
         }
 
         binding.signinButton.setOnClickListener {
+             val sharedPreferences = requireActivity().getSharedPreferences("user_prefs", MODE_PRIVATE)
+                sharedPreferences.edit().putBoolean("is_logged_in", true).apply()
             findNavController().navigate(R.id.action_signin_to_home)
         }
     }
